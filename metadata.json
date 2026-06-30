@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Agent Sandbox",
+  "description": "An advanced multi-agent workspace, brainstorming catalyst, and creative image generator powered by the Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
